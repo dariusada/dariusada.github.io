@@ -3,8 +3,7 @@ title: "Teaching"
 title-block-banner: false
 ---
 
-
-## Fall 2026
+## Winter 2026
 
 ::: {.grid}
 
